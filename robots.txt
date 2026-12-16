@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /portal
+Disallow: /admin
+Disallow: /api/
+Disallow: /provider-login.html
+Disallow: /thank-you.html
+Disallow: /search.html
+
+Sitemap: https://www.365kidsllc.com/sitemap.xml
